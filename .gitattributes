@@ -1,0 +1,8 @@
+# 严格按原始字节保留 GBK (CP936) 编码与 CRLF 换行符，防止在 macOS/Windows 之间拉取时被 Git 自动改写导致 AutoCAD 2020 乱码
+*.lsp -text
+*.dcl -text
+
+# 文档类文件采用 UTF-8 + LF
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
